@@ -1,0 +1,4 @@
+units("mm")
+prop = box(150, 80, 12)
+  | bevel(all, 2)
+  | mat("azure", color=(0.18, 0.43, 0.80), metallic=0.2, roughness=0.32)

@@ -1,0 +1,42 @@
+{
+  "fps": {
+    "num": 24,
+    "den": 1
+  },
+  "shots": [
+    {
+      "id": "hook",
+      "start": 0,
+      "end": 72,
+      "copy": "Reporting should take minutes."
+    },
+    {
+      "id": "action",
+      "start": 72,
+      "end": 144,
+      "copy": "Connect your sources."
+    },
+    {
+      "id": "proof",
+      "start": 144,
+      "end": 216,
+      "copy": "See the numbers update."
+    },
+    {
+      "id": "cta",
+      "start": 216,
+      "end": 288,
+      "copy": "Build your first report."
+    }
+  ],
+  "cues": [
+    {
+      "id": "connect",
+      "frame": 96
+    },
+    {
+      "id": "update",
+      "frame": 156
+    }
+  ]
+}

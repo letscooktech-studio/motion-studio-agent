@@ -1,0 +1,70 @@
+{
+  "fps": {
+    "num": 30,
+    "den": 1
+  },
+  "shots": [
+    {
+      "id": "signal-in",
+      "start": 0,
+      "end": 180,
+      "copy": "Every incident starts with a signal."
+    },
+    {
+      "id": "product-reveal",
+      "start": 180,
+      "end": 390,
+      "copy": "See it all in Relay Grid."
+    },
+    {
+      "id": "incident-triage",
+      "start": 390,
+      "end": 630,
+      "copy": "Know what needs attention."
+    },
+    {
+      "id": "response-plan",
+      "start": 630,
+      "end": 870,
+      "copy": "Turn alerts into a response."
+    },
+    {
+      "id": "ownership",
+      "start": 870,
+      "end": 1110,
+      "copy": "Send it to the right owner."
+    },
+    {
+      "id": "end-card",
+      "start": 1110,
+      "end": 1320,
+      "copy": "Explore Relay Grid."
+    }
+  ],
+  "cues": [
+    {
+      "id": "pulse-arrives",
+      "frame": 72
+    },
+    {
+      "id": "title-settled",
+      "frame": 288
+    },
+    {
+      "id": "incident-opened",
+      "frame": 553
+    },
+    {
+      "id": "plan-ready",
+      "frame": 799
+    },
+    {
+      "id": "route-confirmed",
+      "frame": 1014
+    },
+    {
+      "id": "cta-visible",
+      "frame": 1161
+    }
+  ]
+}
