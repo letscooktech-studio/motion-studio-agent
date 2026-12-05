@@ -1,5 +1,11 @@
 # Motion Studio Agent
 
+![LetsCookTech Open Source Team banner](docs/brand/team-banner.png)
+
+Go from brief and storyboard to an editable motion project with eight agent skills. Try the [sample](#quick-start), explore the [skill library](#skill-library), or watch the [local showcase](#motion-showcase).
+
+[Meet the team (MP4)](docs/brand/team-intro.mp4) · [Explore the studio](https://github.com/letscooktech-studio)
+
 **Eight production skills for turning a video brief into an editable, reviewable deliverable.**
 
 Plan the film in Codex, Claude Code, Gemini CLI, or another skill-aware agent. Use a frame-based timeline to review pacing, build the designed shots in a browser renderer, Blender, or an NLE, then conform and verify the export.
@@ -9,6 +15,13 @@ Plan the film in Codex, Claude Code, Gemini CLI, or another skill-aware agent. U
 ![A blue beveled prop from the included Forma-to-Blender example, rendered under studio lighting](docs/media/hero-prop.png)
 
 *Sample frame from the editable Blender prop. The source model and scene-building script are included.*
+
+
+## Motion showcase
+
+[![Preview of the Motion Studio Agent showcase](docs/brand/motion-studio-showcase.jpg)](docs/brand/motion-studio-showcase.mp4)
+
+[Watch or download the 12-second showcase (MP4)](docs/brand/motion-studio-showcase.mp4). The trial animates camera-style framing and titles over a rendered frame from the included Forma-to-Blender example using local FFmpeg. The export is 1280 × 720 at 30 fps and silent. It used no paid generation services.
 
 ## Quick start
 
