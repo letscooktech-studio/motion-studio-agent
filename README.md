@@ -21,7 +21,13 @@ Plan the film in Codex, Claude Code, Gemini CLI, or another skill-aware agent. U
 
 [![Preview of the Motion Studio Agent showcase](docs/brand/motion-studio-showcase.jpg)](docs/brand/motion-studio-showcase.mp4)
 
-[Watch or download the 12-second showcase (MP4)](docs/brand/motion-studio-showcase.mp4). The trial animates camera-style framing and titles over a rendered frame from the included Forma-to-Blender example using local FFmpeg. The export is 1280 × 720 at 30 fps and silent. It used no paid generation services.
+[Watch or download the 12-second Relay Grid demo (MP4)](docs/brand/motion-studio-showcase.mp4). A rotating signal network, animated queue sorting, cursor-driven incident selection and a routed assignment show a fictional product workflow. All 360 frames and the original sound cues were generated locally.
+
+Reproduce it with the [Python renderer](examples/render_showcase.py), Python with Pillow and NumPy, FFmpeg on PATH, and a local TrueType font.
+
+~~~sh
+python examples/render_showcase.py relay-grid.mp4 /path/to/font.ttf
+~~~
 
 ## Quick start
 
